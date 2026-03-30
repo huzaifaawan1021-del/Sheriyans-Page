@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins";
+}
+
+.main{
+    max-width:1200px ;
+    margin: auto;
+    background-color: black;
+    padding: 70px 30px;
+    margin-top: 3vw;
+    border-radius: 10px;
+    display: flex;
+    gap: 60px;
+    margin: 20px;
+}
+
+.left img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.right h2{
+    color: white;
+    font-size: 42px;
+    line-height: 50px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.sec{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    color: white;
+    gap: 20px;
+}
+.secContainer{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.secContainer h4{
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+}
+.secContainer button{
+    font-size: 20px;
+    padding: 3px 10px;
+    color: #E8602E;
+    background-color: #180905;
+    border: none;
+    border-radius: 8px;
+}
+
+.headingLast{
+    margin-top: 10px;
+    font-size: 38px;
+    color: white;
+}
+.headingLast span{
+    color: #E8602E;
+    font-weight: 400;
+}
+del{
+    font-size: 18px;
+    font-weight: 400;
+}
+.gst{
+    color: white !important;
+    font-size: 15px !important;
+}
+
+.checkCourse{
+    padding: 7px 20px ;
+    border: none;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+@media (max-width:1230px){
+    .right h2{
+        font-size: 35px;
+    }
+}
+
+
+
+@media (max-width:1100px){
+    .right h2{
+        font-size: 28px;
+    }
+}
+
+@media (max-width:1065px){
+    
+.main{
+    flex-direction: column;
+    padding: 20px 30px;
+}
+.main img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+}
+
+@media (max-width:600px){
+    .sec{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    color: white;
+    gap: 20px;
+}
+.right h2{
+    font-size: 20px;
+    line-height: 30px;
+    margin-top: 0;
+}
+.headingLast{
+    font-size: 28px;
+}
+}
